@@ -2685,7 +2685,7 @@ var TREASURES = [
   ["dio_london_text", "電影銘牌・兩個名偵探", "diorama", "#e03131", "#ff922b", 2, "壓克力零件", "《兩個名偵探》透明壓克力銘牌。發光的直排大字「待ってろよ…」意思是「等著我吧…」，還有劇場版 30 週年紀念紅布條、片名和青山老師的親筆簽名！"],
   ["dio_scarlet_bg", "星夜雲層背景", "diorama", "#0f1a24", "#2b4a55", 3, "壓克力零件", "深夜的天空壓克力背景板，厚厚的雲層裡藏著幾顆小星星，下面還透出一點點綠色的夜光，安靜又神秘。"],
   ["dio_scarlet_duo", "緋色的家族・赤井秀一＆安室透", "diorama", "#212529", "#e9ecef", 4, "壓克力零件", "劇場版《緋色的子彈》宣傳雜誌封面的雙人壓克力立牌！戴毛線帽的 FBI 神槍手赤井秀一，和穿白色風衣、雙手抱胸的安室透。兩個人常常互相較勁，站在一起超有氣勢！"],
-  ["dio_scarlet_text", "封面銘牌・anan", "diorama", "#8b0000", "#ffffff", 2, "壓克力零件", "雜誌封面透明壓克力銘牌：紅色草寫的 anan 大標誌，是一本日本雜誌的名字。疊在最前面，整組就變成一本雜誌封面！"],
+  ["dio_scarlet_text", "封面銘牌・緋色的家族", "diorama", "#8b0000", "#ffffff", 2, "壓克力零件", "雜誌封面透明壓克力銘牌：紅色的 anan 大標誌、兩個人的名字，還有「緋色の家族が集う時。」意思是「緋色的家人們聚在一起的時刻」。"],
   ["dio_kidtr_bg", "藏寶航海圖背景", "diorama", "#8d6e4f", "#f4e4c1", 3, "壓克力零件", "像古老航海圖一樣的壓克力背景板！有羅盤線、海星、貝殼和捲捲的雲朵，四個角還有藍綠色的寶石裝飾。"],
   ["dio_kidtr_char", "寶箱上的怪盜基德", "diorama", "#c92a2a", "#ffd43b", 4, "壓克力零件", "怪盜基德翹著腳坐在紅色大寶箱上，一手拿著閃亮的皇冠、一手扶著單片眼鏡，旁邊還有瓶中信、珍珠項鍊和金幣——今晚的獵物到手啦！"],
   ["dio_kidtr_text", "卡片銘牌・Kid the Phantom Thief", "diorama", "#6b4f3a", "#f8f0e3", 2, "壓克力零件", "咖啡色緞帶上寫著「Kid the Phantom Thief」（怪盜基德），下面還有「DETECTIVE CONAN」名牌，疊上去就是一張寶物卡！"],
@@ -3008,8 +3008,8 @@ var DIORAMA_PIECES = {
   },
   dio_scarlet_text: {
     slot: 'text', set: 'scarlet', src: 'dioramas/scarlet_text.png', tag: '封面銘牌',
-    ratio: 897 / 154, homeSet: 'scarlet',
-    home: { cx: 49.89, bottom: 18.5, h: 12.83 }, anchor: 'frame'
+    ratio: 904 / 1157, homeSet: 'scarlet',
+    home: { cx: 50.26, bottom: 98.17, h: 96.42 }, anchor: 'frame'
   },
   dio_kidtr_bg: {
     slot: 'bg', set: 'kid_treasure', src: 'dioramas/kid_treasure_bg.jpg', tag: '背景板',
@@ -3162,7 +3162,7 @@ var DIORAMA_SETS = [
   },
   {
     id: 'scarlet', name: '緋色的家族（赤井秀一 × 安室透）',
-    sub: '星夜雲層 × 赤井秀一＆安室透 × anan 銘牌',
+    sub: '星夜雲層 × 赤井秀一＆安室透 × 封面銘牌',
     icon: '🎯', bg: 'dio_scarlet_bg', chars: ['dio_scarlet_duo'], text: 'dio_scarlet_text',
     pieces: ['dio_scarlet_bg', 'dio_scarlet_duo', 'dio_scarlet_text']
   },
@@ -4446,7 +4446,7 @@ var TPLAY = {
   dio_london_text: ['pop', '🎬,🔥,✦', '「待ってろよ…」——「等著我吧…」，好像在對誰說悄悄話！', '紅布條寫著「劇場版 30 週年紀念作品」，是很特別的一部電影喔！', '左下角是青山剛昌老師的簽名，還有他自己畫的小頭像！'],
   dio_scarlet_bg: ['glow', '🌙,⭐,☁️', '好深的夜晚，雲層裡藏著小星星！', '下面透出一點綠綠的光，好像遠方的城市燈火。', '快到「場景組」放上赤井秀一和安室透！'],
   dio_scarlet_duo: ['zoom', '🎯,🖤,🤍', '黑衣服的赤井秀一、白風衣的安室透，一黑一白好有型！', '赤井秀一是 FBI 的神槍手，安室透是公安警察。', '兩個人雖然常常互看不順眼，但都是保護大家的英雄！'],
-  dio_scarlet_text: ['pop', '📰,❤️,✦', '紅色的 anan 是一本日本雜誌的名字喔！', '仔細看，標誌是藏在赤井秀一的毛線帽後面的。', '疊在最前面，就變成一本雜誌封面了！'],
+  dio_scarlet_text: ['pop', '📰,❤️,✦', '紅色的 anan 是一本日本雜誌的名字喔！仔細看，它藏在赤井的毛線帽後面。', '「緋色の家族が集う時。」——緋色的家人們聚在一起的時刻。', '疊在最前面，就變成一本雜誌封面了！'],
   dio_kidtr_bg: ['glow', '🧭,🐚,⭐', '這是一張古老的航海圖！中間的線是指方向的羅盤。', '右邊有海星和貝殼，左邊還有一顆小海螺。', '快到「場景組」放上坐在寶箱上的怪盜基德！'],
   dio_kidtr_char: ['beat', '👑,💎,🃏', '基德拿到皇冠了！他笑得好得意喔。', '寶箱旁邊有金幣、寶石，還有一瓶瓶中信。', '不過基德偷到寶物之後，常常會再還回去喔！'],
   dio_kidtr_text: ['pop', '🎀,✦,🎩', '「Kid the Phantom Thief」就是英文的「怪盜基德」！', '下面的名牌寫著「DETECTIVE CONAN」名偵探柯南。', '疊上去，整張就像一張收藏卡！'],
